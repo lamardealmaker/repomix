@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1786420638951,
-  "repoUrl": "https://github.com/yamadashy/repomix",
+  "lastUpdate": 1796654660543,
+  "repoUrl": "https://github.com/lamardealmaker/repomix",
   "entries": {
     "Repomix Performance": [
       {
@@ -11018,6 +11018,44 @@ window.BENCHMARK_DATA = {
             "range": "±23",
             "unit": "ms",
             "extra": "Median of 20 runs\nQ1: 1147ms, Q3: 1170ms\nAll times: 1135, 1136, 1145, 1145, 1147, 1147, 1148, 1149, 1152, 1157, 1160, 1162, 1165, 1166, 1167, 1170, 1173, 1184, 1189, 1189ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "koukun0120@gmail.com",
+            "name": "Kazuki Yamada",
+            "username": "yamadashy"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+          "message": "Merge pull request #2103 from yamadashy/dependabot/npm_and_yarn/website/client/npm_and_yarn-9f0afab319\n\nbuild(deps): Bump the npm_and_yarn group across 1 directory with 2 updates",
+          "timestamp": "2026-12-06T17:27:46+09:00",
+          "tree_id": "788e10f94a8283f0e4f3e781b10928f62da3d971",
+          "url": "https://github.com/lamardealmaker/repomix/commit/597d8773d6e8dd21203df1da02b9f17b957a4dd9"
+        },
+        "date": 1796654659538,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Repomix Pack (Linux)",
+            "value": 674,
+            "range": "±11",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 669ms, Q3: 680ms\nAll times: 652, 655, 662, 664, 665, 669, 670, 670, 671, 673, 674, 674, 677, 678, 679, 680, 681, 685, 693, 700ms"
+          },
+          {
+            "name": "Repomix Pack (Windows)",
+            "value": 1137,
+            "range": "±31",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 1128ms, Q3: 1159ms\nAll times: 1111, 1124, 1125, 1125, 1126, 1128, 1128, 1131, 1131, 1134, 1137, 1143, 1147, 1147, 1149, 1159, 1160, 1164, 1166, 1180ms"
           }
         ]
       }
